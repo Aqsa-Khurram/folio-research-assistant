@@ -1,0 +1,20 @@
+# secrets and local data: never commit these
+.env
+.streamlit/secrets.toml
+sessions.db*
+reports/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

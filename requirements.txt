@@ -1,0 +1,8 @@
+langgraph>=0.2.60
+langgraph-checkpoint-sqlite>=2.0
+langchain-core>=0.3
+langchain-groq>=0.2
+ddgs>=9.0
+python-dotenv>=1.0
+streamlit>=1.40
+markdown>=3.6

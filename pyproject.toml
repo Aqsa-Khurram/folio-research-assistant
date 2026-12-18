@@ -1,0 +1,20 @@
+[project]
+name = "folio-research-assistant"
+version = "0.1.0"
+description = "LangGraph research assistant: human review loop, verified citations, Streamlit UI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = [".", "tests"]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E501"]  # embedded CSS/HTML strings are long on purpose
