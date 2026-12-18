@@ -24,7 +24,7 @@ flowchart LR
 ## Quick start
 Requires Python 3.10+ and a free [Groq API key](https://console.groq.com/keys).
 ```bash
-git clone <your-repo-url> && cd <repo>
+git clone https://github.com/Aqsa-Khurram/folio-research-assistant && cd <repo>
 python -m venv .venv
 .venv\Scripts\activate            # Windows   (macOS/Linux: source .venv/bin/activate)
 pip install -r requirements.txt
